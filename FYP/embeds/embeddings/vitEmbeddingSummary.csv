@@ -1,0 +1,4 @@
+artist,metadataRows,embeddingRows,embeddingDim,countsMatch
+monet,702,702,768,True
+picasso,702,702,768,True
+pissarro,702,702,768,True

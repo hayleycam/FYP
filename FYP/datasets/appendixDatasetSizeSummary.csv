@@ -1,0 +1,4 @@
+artist,rowsBefore,rowsAfter,actionTaken,yearMinBefore,yearMaxBefore,yearMinAfter,yearMaxAfter
+monet,1350,702,downsampled,1858,1926,1858,1926
+picasso,895,702,downsampled,1890,1972,1890,1972
+pissarro,702,702,keptUnchanged,1853,1903,1853,1903

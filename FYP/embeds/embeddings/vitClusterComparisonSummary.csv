@@ -1,0 +1,4 @@
+artist,model,selectedK,meanDominantClusterShare,clusterSizes
+monet,ViT,2,0.7293214029145489,"{0: 306, 1: 396}"
+picasso,ViT,2,0.7218031764720578,"{0: 323, 1: 379}"
+pissarro,ViT,3,0.6163115979561598,"{0: 323, 1: 210, 2: 169}"

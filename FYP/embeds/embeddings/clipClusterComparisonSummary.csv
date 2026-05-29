@@ -1,0 +1,4 @@
+artist,model,selectedK,reason,clusterSizes
+picasso,CLIP,2,highest silhouette among simple solutions; clear early-later temporal split,"{0: 264, 1: 438}"
+monet,CLIP,2,highest silhouette among simple solutions; broad early/mid versus late pattern,"{0: 398, 1: 304}"
+pissarro,CLIP,3,highest silhouette and visible elbow; clearer early/mid/late-style structure,"{0: 363, 1: 152, 2: 187}"

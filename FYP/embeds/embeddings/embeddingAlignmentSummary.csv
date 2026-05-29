@@ -1,0 +1,4 @@
+artist,clipMetaRows,clipEmbedRows,clipEmbedDim,vitMetaRows,vitEmbedRows,vitEmbedDim,clipCountsMatch,vitCountsMatch,metaRowCountsMatchAcrossModels
+monet,702,702,512,702,702,768,True,True,True
+picasso,702,702,512,702,702,768,True,True,True
+pissarro,702,702,512,702,702,768,True,True,True

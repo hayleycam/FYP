@@ -1,0 +1,4 @@
+artist,sameFilenameOrder,sameYearOrder,sameTitleOrder
+monet,True,True,True
+picasso,True,True,True
+pissarro,True,True,True

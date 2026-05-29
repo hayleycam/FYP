@@ -1,0 +1,7 @@
+Artist,Model,Year prediction MAE ± SD,Trivial baseline MAE ± SD,Shuffled baseline MAE ± SD,Improvement over trivial baseline
+Monet,CLIP,9.84 ± 0.39,11.83 ± 0.53,23.51 ± 0.79,1.99
+Monet,ViT,10.3 ± 0.66,11.83 ± 0.53,25.37 ± 1.31,1.53
+Picasso,CLIP,14.63 ± 0.75,17.97 ± 0.51,33.76 ± 1.44,3.34
+Picasso,ViT,16.65 ± 0.9,17.97 ± 0.51,36.83 ± 1.72,1.32
+Pissarro,CLIP,8.0 ± 0.43,10.27 ± 0.32,19.68 ± 0.86,2.27
+Pissarro,ViT,9.28 ± 0.4,10.27 ± 0.32,19.98 ± 0.19,1.0
